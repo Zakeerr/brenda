@@ -9,7 +9,7 @@ export function Hero() {
     >
       <div className="absolute inset-x-0 top-0 h-[58svh] min-h-[28rem] md:hidden">
         <Image
-          src="/images/hero-mobile.webp"
+          src="/brenda/images/hero-mobile.webp"
           alt="Brenda Inara sorrindo na academia"
           fill
           priority
@@ -19,7 +19,7 @@ export function Hero() {
         />
       </div>
       <Image
-        src="/images/hero.webp"
+        src="/brenda/images/hero.webp"
         alt="Brenda Inara sorrindo na academia"
         fill
         priority

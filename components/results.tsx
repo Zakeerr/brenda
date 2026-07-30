@@ -14,22 +14,22 @@ const results: Result[] = [
     title: 'Emagrecimento & disposição',
     metric: '-23kg',
     metricLabel: 'de perda de peso',
-    before: '/images/result-waterfall.jpeg',
-    after: '/images/result-front.png',
+    before: '/brenda/images/result-waterfall.jpeg',
+    after: '/brenda/images/result-front.png',
   },
   {
     title: 'Resultado com 1 mês de treino',
     metric: '-7,5kg',
     metricLabel: 'em apenas 30 dias',
-    before: '/images/result-side-before.jpeg',
-    after: '/images/result-side-after.jpeg',
+    before: '/brenda/images/result-side-before.jpeg',
+    after: '/brenda/images/result-side-after.jpeg',
   },
   {
     title: 'Melhora postural & definição',
     metric: 'Redução % gordura',
     metricLabel: 'de gordura corporal',
-    before: '/images/result-back-before.png',
-    after: '/images/result-back-after.png',
+    before: '/brenda/images/result-back-before.png',
+    after: '/brenda/images/result-back-after.png',
   },
 ]
 
