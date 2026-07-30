@@ -9,8 +9,8 @@ const features = [
 ]
 
 const screens = [
-  { src: '/brenda/images/mfit-superiores.png', alt: 'App MFIT - treino de membros superiores' },
-  { src: '/brenda/images/mfit-casa.png', alt: 'App MFIT - treino em casa' },
+  { src: '/images/mfit-superiores.png', alt: 'App MFIT - treino de membros superiores' },
+  { src: '/images/mfit-casa.png', alt: 'App MFIT - treino em casa' },
 ]
 
 export function Platform() {

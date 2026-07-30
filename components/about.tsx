@@ -29,7 +29,7 @@ export function About() {
           <div className="flex justify-center">
             <div className="relative w-full max-w-md rounded-3xl gold-border bg-card p-6 text-center shadow-2xl">
               <Image
-                src="/brenda/images/logo.png"
+                src="/images/logo.png"
                 alt="Logo Brenda Inara"
                 width={160}
                 height={100}
@@ -37,7 +37,7 @@ export function About() {
               />
               <div className="relative mx-auto aspect-square w-56 overflow-hidden rounded-full border-4 border-gold/70 gold-glow sm:w-64">
                 <Image
-                  src="/brenda/images/agrvai.png"
+                  src="/images/agrvai.png"
                   alt="Brenda Inara, personal trainer"
                   fill
                   className="object-cover object-top"

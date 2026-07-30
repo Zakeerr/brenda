@@ -31,7 +31,7 @@ export function Contact() {
           {/* Photo */}
           <div className="relative mx-auto w-full max-w-sm overflow-hidden rounded-2xl border-2 border-gold/70 gold-glow">
             <Image
-              src="/brenda/images/contact.jpeg"
+              src="/images/contact.jpeg"
               alt="Brenda Inara, personal trainer"
               width={600}
               height={720}

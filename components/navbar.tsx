@@ -37,7 +37,7 @@ export function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2.5 md:px-8 md:py-3">
         <a href="#inicio" className="flex items-center" aria-label="Brenda Inara - Início">
           <Image
-            src="/brenda/images/logo.png"
+            src="/images/logo.png"
             alt="Logo Brenda Inara Personal Trainer"
             width={150}
             height={100}
