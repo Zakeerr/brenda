@@ -264,3 +264,9 @@
     }
   }
 }
+/* Centraliza o último resultado na grade de 3 colunas */
+@media (min-width: 1024px) {
+  .last-result-card {
+    grid-column: 2;
+  }
+}

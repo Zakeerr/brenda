@@ -31,6 +31,13 @@ const results: Result[] = [
     before: '/images/result-back-before.png',
     after: '/images/result-back-after.png',
   },
+   {
+    title: 'natural & saudável',
+    metric: 'Emagrecimento Saudável',
+    metricLabel: '',
+    before: '/images/before.png',
+    after: '/images/after1.png',
+  },
 ]
 
 function Photo({ src, tag, alt }: { src: string; tag: string; alt: string }) {
@@ -62,11 +69,13 @@ export function Results() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-3">
-          {results.map((r) => (
-            <article
-              key={r.title}
-              className="flex flex-col gap-5 rounded-2xl gold-border bg-card p-5 shadow-xl"
-            >
+          {results.map((r, index) => (
+  <article
+    key={r.title}
+    className={`flex flex-col gap-5 rounded-2xl gold-border bg-card p-5 shadow-xl ${
+      index === results.length - 1 ? 'lg:col-start-2' : ''
+    }`}
+  >
               <div className="flex items-center gap-3">
                 <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold">
                   <Dumbbell className="size-6" />
