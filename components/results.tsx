@@ -40,7 +40,7 @@ const results: Result[] = [
   },
   {
     title: 'Evolução com acompanhamento',
-    metric: 'Mais disposição',
+    metric: 'Emagrecimento saudável',
     metricLabel: 'resultado de constância nos treinos',
     before: '/images/avaliacao/pessoa_01_antes.png',
     after: '/images/avaliacao/pessoa_01_depois.png',
@@ -51,13 +51,6 @@ const results: Result[] = [
     metricLabel: 'melhora visível na avaliação',
     before: '/images/avaliacao/pessoa_02_antes.png',
     after: '/images/avaliacao/pessoa_02_depois.png',
-  },
-  {
-    title: 'Redução de medidas',
-    metric: 'Menos medidas',
-    metricLabel: 'abdômen e quadril mais definidos',
-    before: '/images/avaliacao/pessoa_03_antes.png',
-    after: '/images/avaliacao/pessoa_03_depois.png',
   },
   {
     title: 'Transformação & definição',
@@ -71,8 +64,8 @@ const results: Result[] = [
 function Photo({ src, tag, alt }: { src: string; tag: string; alt: string }) {
   return (
     <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl border-2 border-gold/70 gold-glow">
-      <Image src={src || '/placeholder.svg'} alt={alt} fill className="object-cover" />
-      <span className="absolute left-2 top-2 rounded-md bg-background/80 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-gold backdrop-blur-sm">
+      <Image src={src || '/placeholder.svg'} alt={alt} fill className="object-cover object-top" />
+      <span className="absolute bottom-2 left-2 rounded-md bg-background/80 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-gold backdrop-blur-sm">
         {tag}
       </span>
     </div>
@@ -114,7 +107,13 @@ export function Results() {
                 </div>
               </div>
 
-              <p className="font-serif text-5xl font-bold text-gold-gradient text-gold-glow">{r.metric}</p>
+              <p
+                className={`font-serif font-bold text-gold-gradient text-gold-glow ${
+                  Math.max(...r.metric.split(' ').map((w) => w.length)) > 10 ? 'text-4xl' : 'text-5xl'
+                }`}
+              >
+                {r.metric}
+              </p>
 
               <div className="grid grid-cols-2 gap-3">
                 <Photo src={r.before} tag="Antes" alt={`Antes - ${r.title}`} />
