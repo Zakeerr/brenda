@@ -38,6 +38,34 @@ const results: Result[] = [
     before: '/images/before.png',
     after: '/images/after1.png',
   },
+  {
+    title: 'Evolução com acompanhamento',
+    metric: 'Mais disposição',
+    metricLabel: 'resultado de constância nos treinos',
+    before: '/images/avaliacao/pessoa_01_antes.png',
+    after: '/images/avaliacao/pessoa_01_depois.png',
+  },
+  {
+    title: 'Postura & composição corporal',
+    metric: 'Postura corrigida',
+    metricLabel: 'melhora visível na avaliação',
+    before: '/images/avaliacao/pessoa_02_antes.png',
+    after: '/images/avaliacao/pessoa_02_depois.png',
+  },
+  {
+    title: 'Redução de medidas',
+    metric: 'Menos medidas',
+    metricLabel: 'abdômen e quadril mais definidos',
+    before: '/images/avaliacao/pessoa_03_antes.png',
+    after: '/images/avaliacao/pessoa_03_depois.png',
+  },
+  {
+    title: 'Transformação & definição',
+    metric: 'Corpo redefinido',
+    metricLabel: 'resultado da avaliação física',
+    before: '/images/avaliacao/pessoa_04_antes.png',
+    after: '/images/avaliacao/pessoa_04_depois.png',
+  },
 ]
 
 function Photo({ src, tag, alt }: { src: string; tag: string; alt: string }) {
@@ -68,13 +96,11 @@ export function Results() {
           <div className="mx-auto mt-4 h-px w-28 bg-gradient-to-r from-transparent via-gold to-transparent" />
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-3">
-          {results.map((r, index) => (
+        <div className="flex flex-wrap justify-center gap-8">
+          {results.map((r) => (
   <article
     key={r.title}
-    className={`flex flex-col gap-5 rounded-2xl gold-border bg-card p-5 shadow-xl ${
-      index === results.length - 1 ? 'lg:col-start-2' : ''
-    }`}
+    className="flex w-full flex-col gap-5 rounded-2xl gold-border bg-card p-5 shadow-xl lg:w-[calc((100%-4rem)/3)]"
   >
               <div className="flex items-center gap-3">
                 <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold">
